@@ -1,7 +1,7 @@
 # shoalsRF-repository
 This repository contains code and data associated with a research paper entitled  
 "Subtidal kelp habitat classification at the Isles of Shoals: an integrative Random Forest approach using bathymetry and Landsat imagery"  
-A preprint is available here: http://dx.doi.org/10.2139/ssrn.5015017 
+The paper has been published by PLOS One and is available here: https://doi.org/10.1371/journal.pone.0338218
 
 **Software, packages, and utilities**  
 The following software was used in the course of this research:
